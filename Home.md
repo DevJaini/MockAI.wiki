@@ -36,11 +36,6 @@ In today’s competitive job market, performing well in interviews is crucial. T
 
 We are still working on finalizing the UI design for the platform. However, we are actively working on the interface and will include updates and visual previews as they become available.
 
-1. **Homepage**: A clean, minimal design with a brief introduction to the platform and a prominent "Start Interview" button.
-2. **Upload Section**: Users can upload their resume and job description in an easy-to-follow section.
-3. **Interview Page**: Features the live video mock interview with question prompts from the AI and a live video feed of the user for analysis.
-4. **Feedback Section**: After the interview, a dashboard displaying performance metrics (speech clarity, body language, strengths, and areas of improvement).
-
 ---
 
 ## Technology Stack
@@ -81,13 +76,13 @@ We are still working on finalizing the UI design for the platform. However, we a
 ## About the Developers
 
 - **Jaini Shah** : Frontend Developer  
-  Jaini is an IT master's student with a strong background in web development, focusing on React.js and JavaScript technologies. She is responsible for building the frontend of the platform, ensuring a smooth and intuitive user experience. Jaini handles the React.js coding and integrates the frontend with the backend API, allowing for seamless interaction with the AI-driven features.
+  Jaini is an master's student with a strong background in web development, focusing on React.js and JavaScript technologies. She is responsible for building the frontend of the platform, and integrates the frontend with the backend API.
 
 - **Krutik Doshi** : UI/UX Designer and Documentation Specialist  
-  Krutik is skilled in UI/UX design and is responsible for creating a user-friendly and visually appealing interface. His focus is on making the platform easy to navigate and accessible to all users. Krutik also plays a key role in project planning and documentation, ensuring that the project stays organized and all team members are aligned. He’s helping refine the UI and working on user manuals, developer notes, and other documentation.
+  Krutik is skilled in UI/UX design and is responsible for creating a user-friendly and visually appealing interface. Krutik handles project planning and documentation, ensuring that the project stays organized and all team members are aligned.
 
 - **Kathan Pathak** : AI/ML Specialist and Backend Developer  
-  Kathan is the team’s AI/ML expert, responsible for setting up the backend architecture and integrating AI models. He has set up the FastAPI backend and initialized the OpenAI API client for generating custom interview questions based on resumes and job descriptions. Kathan is also working on integrating MediaPipe for facial expression analysis and pyttsx3 for text-to-speech functionalities, ensuring that the AI can evaluate speech and body language effectively.
+  Kathan is the team’s AI/ML expert, responsible for setting up the backend architecture and integrating AI models.
 
 We are graduate students pursuing computer science at Loyola Marymount University
 
@@ -128,12 +123,6 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 
 3. **Expanded Resume Input Options**:  
    We plan to add more flexibility to the resume input, allowing users to directly copy and paste their resume text or link their LinkedIn profiles for a smoother experience.
-
-4. **AI Question Customization**:  
-   Enhancing the AI’s ability to generate more personalized and job-specific questions based on deeper analysis of the uploaded resumes and job descriptions.
-
-5. **Real-Time Feedback During Interviews**:  
-   Introducing live, real-time feedback that can offer tips during the interview itself, such as suggesting improvements in speech or posture while the interview is happening.
 
 ---
 
