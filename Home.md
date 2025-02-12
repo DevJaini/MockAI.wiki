@@ -137,4 +137,4 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 
 ---
 
-Professor _**Amy Harry**_ is guiding the development of "MockAI," providing expertise and support to ensure the project’s success and alignment with academic goals.
+Professor _**Emi Harry**_ is guiding the development of "MockAI," providing expertise and support to ensure the project’s success and alignment with academic goals.
