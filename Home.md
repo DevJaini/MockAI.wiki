@@ -1,9 +1,14 @@
-# AI-Powered Job Interview Simulator
+# MockAI: AI-Powered Job Interview Simulator
 
 ## Introduction
+
 The AI-Powered Job Interview Simulator is a web-based platform designed to help job seekers prepare for interviews through an AI-driven mock interview system. The platform customizes interview questions based on the user’s resume and the specific job description, provides real-time feedback on speech and body language, and offers valuable insights to improve performance.
 
+---
+
 ## Project Relevance
+
+In today’s competitive job market, performing well in interviews is crucial. This project aims to bridge the gap by providing job seekers with an interactive and personalized interview preparation tool. By simulating realistic interviews with intelligent feedback, users can better understand their strengths and weaknesses before facing real-world interviews.
 
 ### Target Audience:
 - **Job Seekers**: Individuals preparing for job interviews, especially those applying for technical roles, who need to improve their interview performance.
@@ -15,40 +20,44 @@ The AI-Powered Job Interview Simulator is a web-based platform designed to help 
 - **Offer Detailed Performance Feedback**: Evaluate speech clarity, tone, confidence, and body language to help users identify areas for improvement.
 - **Prepare Users for Real-World Interviews**: To increase the chances of job seekers excelling in their interviews with real-time analysis and post-interview feedback.
 
-### Local Context:
-The project aims to support job seekers in today’s competitive job market by giving them tools to better prepare for interviews. The increasing reliance on online interviews makes the development of a tool to simulate real-time interviews even more relevant.
-
-### Industry Relevance:
-The increasing use of AI and video interviews in recruitment processes necessitates platforms that can simulate such scenarios. This project aligns with current trends in AI-driven recruitment tools and offers an innovative approach to preparing for such interviews. It is particularly relevant in sectors such as tech, consulting, and finance where interviews can be both technical and behavioral.
-
+---
 
 ## Unique Features
+
 - **Resume-Based Question Generation:** Custom interview questions based on the user’s resume and job description.
 - **Live AI Video Interview:** AI conducts real-time video mock interviews, using speech recognition to assess responses.
 - **Body Language & Gesture Analysis:** Uses MediaPipe to evaluate facial expressions and movements to assess the user’s confidence.
 - **Performance Feedback:** Detailed insights on performance, highlighting strengths and areas for improvement.
 - **Speech Analysis:** Analyzes speech clarity, tone, and confidence levels using AI models.
 
+--
+
 ## UI Snapshots
-Since you have limited time and don't have UI snapshots, you can focus on describing the website layout:
+
+We are still working on finalizing the UI design for the platform. However, we are actively working on the interface and will include updates and visual previews as they become available.
+
 1. **Homepage**: A clean, minimal design with a brief introduction to the platform and a prominent "Start Interview" button.
 2. **Upload Section**: Users can upload their resume and job description in an easy-to-follow section.
 3. **Interview Page**: Features the live video mock interview with question prompts from the AI and a live video feed of the user for analysis.
 4. **Feedback Section**: After the interview, a dashboard displaying performance metrics (speech clarity, body language, strengths, and areas of improvement).
 
+---
 
 ## Technology Stack
+
 - **Frontend:** React.js for the web interface.
 - **Backend:** Python with FastAPI for efficient API handling.
 - **AI/ML Models:** OpenAI GPT-4 for resume-based question generation.
 - **Body Language Analysis:** MediaPipe for gesture and facial expression analysis.
 - **Speech Processing:** pyttsx3 for speech-to-text and text-to-speech conversion.
 
-## Detailed User Manual
+---
 
-1. **Create an Account/Login**:
-   - To get started, users must create an account using their email address or a social login option.
-   - Once logged in, they will be directed to the dashboard.
+## User Manual
+
+1. **Homepage**:
+   - When users first visit the platform, they will land on the homepage. This page includes a brief introduction to the AI-Powered Job Interview Simulator and its features.
+   - **Start Interview Button**: A prominent "Start Interview" button on the homepage will guide users to the next steps in the interview process.
 
 2. **Upload Resume and Job Description**:
    - The user can upload their resume and job description in PDF or DOCX format.
@@ -70,36 +79,58 @@ Since you have limited time and don't have UI snapshots, you can focus on descri
 ---
 
 ## About the Developers
-- **Jaini Shah**: Project Lead and Developer. Jaini is an IT master’s student with a focus on backend technologies and AI-driven solutions.
+
+- **Jaini Shah** : Frontend Developer  
+  Jaini is an IT master's student with a strong background in web development, focusing on React.js and JavaScript technologies. She is responsible for building the frontend of the platform, ensuring a smooth and intuitive user experience. Jaini handles the React.js coding and integrates the frontend with the backend API, allowing for seamless interaction with the AI-driven features.
+
+- **Krutik Doshi** : UI/UX Designer and Documentation Specialist  
+  Krutik is skilled in UI/UX design and is responsible for creating a user-friendly and visually appealing interface. His focus is on making the platform easy to navigate and accessible to all users. Krutik also plays a key role in project planning and documentation, ensuring that the project stays organized and all team members are aligned. He’s helping refine the UI and working on user manuals, developer notes, and other documentation.
+
+- **Kathan Pathak** : AI/ML Specialist and Backend Developer  
+  Kathan is the team’s AI/ML expert, responsible for setting up the backend architecture and integrating AI models. He has set up the FastAPI backend and initialized the OpenAI API client for generating custom interview questions based on resumes and job descriptions. Kathan is also working on integrating MediaPipe for facial expression analysis and pyttsx3 for text-to-speech functionalities, ensuring that the AI can evaluate speech and body language effectively.
+
+---
 
 ## Developers' Notes
 
 ### Kathan Pathak:
-- **Backend Setup**: Successfully set up FastAPI as the backend for handling requests and managing the interview flow.
-- **AI Integration**: Initialized OpenAI API client for interview question generation based on resumes and job descriptions.
-- **Body Language & Speech**: Integrated MediaPipe for facial expression detection and started working on gesture analysis for confidence assessment. Implemented pyttsx3 for real-time speech-to-text and text-to-speech functionality.
+- **Backend Setup and AI Integration**: Started setting up FastAPI for the backend and working on integrating the OpenAI API for generating interview questions based on resumes and job descriptions.
 
 ### Jaini Shah:
-- **Frontend Development**: Developed the website interface using React.js, focusing on creating a smooth user experience for both the resume upload and interview simulation.
-- **JavaScript**: Writing the logic to communicate between the frontend and the FastAPI backend. Ensuring the responses from AI are presented in an engaging way.
+- **Frontend Development**: Developing the website interface using React.js, working on building the core structure for the resume upload and interview simulation features.
 
 ### Krutik Doshi:
-- **UI/UX Design**: Designing the user interface with a focus on simplicity, usability, and accessibility. Helping ensure the platform is intuitive for users to navigate.
-- **Documentation**: Managing project documentation, including writing user manuals, developer notes, and planning upcoming updates.
-- **Planning and Workflow**: Helping define project milestones, work allocation, and ensuring smooth communication between the team members.
+- **UI/UX Design and Documentation**: Working on the user interface. Also working on the project documentation and planning. 
 
-
+---
 
 ## Upcoming Updates
 
-1. **Beta Testing**: The platform will soon enter beta testing with real users to receive direct feedback on the UI/UX and AI performance.
-2. **Enhanced Body Language Analysis**: More advanced body language analysis features, including posture detection, will be added to the system.
-3. **Speech Feedback**: The system will be enhanced to provide more detailed feedback on speech clarity, tone, and pace.
-4. **Live AI Feedback**: Integration of live feedback where the AI will provide real-time suggestions during the interview.
+1. **UI Design Finalization**: We will continue developing and finalizing the user interface, focusing on the homepage, resume upload functionality, and the interview simulation page.
 
-## Future Developments
+2. **Frontend Development**: Implement the frontend functionality for the "Start Interview" process, resume upload interface, and integration with the backend to pass the uploaded resume for question generation.
 
-1. **Mobile Web App**: Development of a mobile-compatible version of the platform to ensure accessibility from all devices.
-2. **Multi-Language Support**: Adding multi-language capabilities to help non-English speakers prepare for interviews.
-3. **Mock Technical Interviews**: Expansion to include coding or technical skill-based mock interviews with AI-generated coding questions.
-4. **Interview Simulations for Multiple Job Roles**: The platform will expand to support different types of job roles, not just technical ones, to offer a broader range of mock interviews
+3. **Backend Development**: The FastAPI backend will be further developed to handle data flow between the frontend and AI systems. This includes refining the OpenAI API integration for question generation based on user resumes.
+
+4. **Documentation and Planning**: Continue to refine project documentation, including detailed user manuals, developer notes, and defining the next steps for the following sprints.
+
+---
+
+## Future Development
+
+1. **Improved Speech and Body Language Feedback**:  
+   Once the initial body language and speech analysis features are integrated, we will work on refining them for more accurate and detailed feedback on users’ tone, pace, posture, and facial expressions.
+
+2. **User Interface Enhancements**:  
+   As we progress, we will continue refining the user interface, adding more interactive elements to improve the overall user experience. This includes better feedback visualizations and dynamic suggestions during the interview.
+
+3. **Expanded Resume Input Options**:  
+   We plan to add more flexibility to the resume input, allowing users to directly copy and paste their resume text or link their LinkedIn profiles for a smoother experience.
+
+4. **AI Question Customization**:  
+   Enhancing the AI’s ability to generate more personalized and job-specific questions based on deeper analysis of the uploaded resumes and job descriptions.
+
+5. **Real-Time Feedback During Interviews**:  
+   Introducing live, real-time feedback that can offer tips during the interview itself, such as suggesting improvements in speech or posture while the interview is happening.
+
+---
