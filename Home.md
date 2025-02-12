@@ -10,12 +10,12 @@ The AI-Powered Job Interview Simulator is a web-based platform designed to help 
 
 In today’s competitive job market, performing well in interviews is crucial. This project aims to bridge the gap by providing job seekers with an interactive and personalized interview preparation tool. By simulating realistic interviews with intelligent feedback, users can better understand their strengths and weaknesses before facing real-world interviews.
 
-### Target Audience:
+Target Audience:
 - **Job Seekers**: Individuals preparing for job interviews, especially those applying for technical roles, who need to improve their interview performance.
 - **Career Coaches**: Professionals guiding individuals in interview preparation who can use the tool for mock interviews.
 - **Recruitment Firms**: Organizations that could integrate the platform into their recruitment process to assess candidates before actual interviews.
 
-### Goals:
+Goals:
 - **Provide Personalized Mock Interviews**: To allow users to practice with interview questions tailored to their resumes and specific job roles.
 - **Offer Detailed Performance Feedback**: Evaluate speech clarity, tone, confidence, and body language to help users identify areas for improvement.
 - **Prepare Users for Real-World Interviews**: To increase the chances of job seekers excelling in their interviews with real-time analysis and post-interview feedback.
@@ -90,14 +90,14 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 
 ## Developers' Notes
 
-### Kathan Pathak:
-- **Backend Setup and AI Integration**: Started setting up FastAPI for the backend and working on integrating the OpenAI API for generating interview questions based on resumes and job descriptions.
-
-### Jaini Shah:
+Jaini Shah:
 - **Frontend Development**: Developing the website interface using React.js, working on building the core structure for the resume upload and interview simulation features.
 
-### Krutik Doshi:
+Krutik Doshi:
 - **UI/UX Design and Documentation**: Working on the user interface. Also working on the project documentation and planning. 
+
+Kathan Pathak:
+- **Backend Setup and AI Integration**: Started setting up FastAPI for the backend and working on integrating the OpenAI API for generating interview questions based on resumes and job descriptions.
 
 ---
 
