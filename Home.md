@@ -1,6 +1,7 @@
-Here’s a more detailed "Project Relevance" section along with other sections you requested:
+# AI-Powered Job Interview Simulator
 
----
+## Introduction
+The AI-Powered Job Interview Simulator is a web-based platform designed to help job seekers prepare for interviews through an AI-driven mock interview system. The platform customizes interview questions based on the user’s resume and the specific job description, provides real-time feedback on speech and body language, and offers valuable insights to improve performance.
 
 ## Project Relevance
 
@@ -20,7 +21,13 @@ The project aims to support job seekers in today’s competitive job market by g
 ### Industry Relevance:
 The increasing use of AI and video interviews in recruitment processes necessitates platforms that can simulate such scenarios. This project aligns with current trends in AI-driven recruitment tools and offers an innovative approach to preparing for such interviews. It is particularly relevant in sectors such as tech, consulting, and finance where interviews can be both technical and behavioral.
 
----
+
+## Unique Features
+- **Resume-Based Question Generation:** Custom interview questions based on the user’s resume and job description.
+- **Live AI Video Interview:** AI conducts real-time video mock interviews, using speech recognition to assess responses.
+- **Body Language & Gesture Analysis:** Uses MediaPipe to evaluate facial expressions and movements to assess the user’s confidence.
+- **Performance Feedback:** Detailed insights on performance, highlighting strengths and areas for improvement.
+- **Speech Analysis:** Analyzes speech clarity, tone, and confidence levels using AI models.
 
 ## UI Snapshots
 Since you have limited time and don't have UI snapshots, you can focus on describing the website layout:
@@ -29,9 +36,13 @@ Since you have limited time and don't have UI snapshots, you can focus on descri
 3. **Interview Page**: Features the live video mock interview with question prompts from the AI and a live video feed of the user for analysis.
 4. **Feedback Section**: After the interview, a dashboard displaying performance metrics (speech clarity, body language, strengths, and areas of improvement).
 
-You can also create simple wireframes or flow diagrams using tools like Figma or even PowerPoint to represent the UI structure.
 
----
+## Technology Stack
+- **Frontend:** React.js for the web interface.
+- **Backend:** Python with FastAPI for efficient API handling.
+- **AI/ML Models:** OpenAI GPT-4 for resume-based question generation.
+- **Body Language Analysis:** MediaPipe for gesture and facial expression analysis.
+- **Speech Processing:** pyttsx3 for speech-to-text and text-to-speech conversion.
 
 ## Detailed User Manual
 
@@ -58,6 +69,9 @@ You can also create simple wireframes or flow diagrams using tools like Figma or
 
 ---
 
+## About the Developers
+- **Jaini Shah**: Project Lead and Developer. Jaini is an IT master’s student with a focus on backend technologies and AI-driven solutions.
+
 ## Developers' Notes
 
 ### Kathan Pathak:
@@ -74,7 +88,7 @@ You can also create simple wireframes or flow diagrams using tools like Figma or
 - **Documentation**: Managing project documentation, including writing user manuals, developer notes, and planning upcoming updates.
 - **Planning and Workflow**: Helping define project milestones, work allocation, and ensuring smooth communication between the team members.
 
----
+
 
 ## Upcoming Updates
 
@@ -83,15 +97,9 @@ You can also create simple wireframes or flow diagrams using tools like Figma or
 3. **Speech Feedback**: The system will be enhanced to provide more detailed feedback on speech clarity, tone, and pace.
 4. **Live AI Feedback**: Integration of live feedback where the AI will provide real-time suggestions during the interview.
 
----
-
 ## Future Developments
 
 1. **Mobile Web App**: Development of a mobile-compatible version of the platform to ensure accessibility from all devices.
 2. **Multi-Language Support**: Adding multi-language capabilities to help non-English speakers prepare for interviews.
 3. **Mock Technical Interviews**: Expansion to include coding or technical skill-based mock interviews with AI-generated coding questions.
-4. **Interview Simulations for Multiple Job Roles**: The platform will expand to support different types of job roles, not just technical ones, to offer a broader range of mock interviews.
-
----
-
-This structure gives a comprehensive view of your project and helps your GitHub Wiki look polished and professional.
+4. **Interview Simulations for Multiple Job Roles**: The platform will expand to support different types of job roles, not just technical ones, to offer a broader range of mock interviews
