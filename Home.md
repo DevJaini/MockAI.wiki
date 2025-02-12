@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The AI-Powered Job Interview Simulator is a web-based platform designed to help job seekers prepare for interviews through an AI-driven mock interview system. The platform customizes interview questions based on the user’s resume and the specific job description, provides real-time feedback on speech and body language, and offers valuable insights to improve performance.
+MockAI is a web-based platform designed to help job seekers prepare for interviews through an AI-driven mock interview system. The platform customizes interview questions based on the user’s resume and the specific job description, provides real-time feedback on speech and body language, and offers valuable insights to improve performance.
 
 ---
 
@@ -66,10 +66,6 @@ We are still working on finalizing the UI design for the platform. However, we a
 4. **Feedback and Review**:
    - Once the mock interview ends, users will receive feedback on their answers, speech quality, and body language.
    - The feedback will include suggestions for improvement, such as speaking more clearly or using more confident body language.
-
-5. **Improve and Retake**:
-   - Users can review their performance and retake the interview to improve their score.
-   - They can also get detailed reports on speech analysis, tone, confidence levels, and gesture analysis.
 
 ---
 
