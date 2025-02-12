@@ -30,7 +30,7 @@ In today’s competitive job market, performing well in interviews is crucial. T
 - **Performance Feedback:** Detailed insights on performance, highlighting strengths and areas for improvement.
 - **Speech Analysis:** Analyzes speech clarity, tone, and confidence levels using AI models.
 
---
+---
 
 ## UI Snapshots
 
@@ -89,6 +89,8 @@ We are still working on finalizing the UI design for the platform. However, we a
 - **Kathan Pathak** : AI/ML Specialist and Backend Developer  
   Kathan is the team’s AI/ML expert, responsible for setting up the backend architecture and integrating AI models. He has set up the FastAPI backend and initialized the OpenAI API client for generating custom interview questions based on resumes and job descriptions. Kathan is also working on integrating MediaPipe for facial expression analysis and pyttsx3 for text-to-speech functionalities, ensuring that the AI can evaluate speech and body language effectively.
 
+We are graduate students pursuing computer science at Loyola Marymount University
+
 ---
 
 ## Developers' Notes
@@ -134,3 +136,5 @@ We are still working on finalizing the UI design for the platform. However, we a
    Introducing live, real-time feedback that can offer tips during the interview itself, such as suggesting improvements in speech or posture while the interview is happening.
 
 ---
+
+Professor Amy Harry is guiding the development of "MockAI," providing expertise and support to ensure the project’s success and alignment with academic goals.
