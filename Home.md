@@ -22,7 +22,7 @@ Goals:
 
 ---
 
-# **Social Impact**  
+## **Social Impact**  
 
 - **Bridging Employment Gaps:** Helping job seekers—especially fresh graduates, career switchers, and individuals from underprivileged backgrounds—improve their confidence and performance. This leads to **better hiring outcomes** and reduces employment disparities.  
 
