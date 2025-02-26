@@ -47,7 +47,7 @@ Goals:
 
 **Signup Page:**
 
-<img width="643" alt="Screen Shot 2025-02-26 at 11 42 15 AM" src="https://github.com/user-attachments/assets/79174269-35f9-4142-a375-9361bfff1b35" />
+<img width="543" alt="Screen Shot 2025-02-26 at 11 42 15 AM" src="https://github.com/user-attachments/assets/79174269-35f9-4142-a375-9361bfff1b35" />
 
 **Login Page:**
 
@@ -55,8 +55,7 @@ Goals:
 
 **Forgot Password Pages:**
 
-<img width="443" alt="Screen Shot 2025-02-26 at 11 43 21 AM" src="https://github.com/user-attachments/assets/9ea02d83-9572-452d-8345-f90e313e5587" /><img width="443" alt="Screen Shot 2025-02-26 at 11 43 45 AM" src="https://github.com/user-attachments/assets/2c3027c9-76ee-49a5-8016-e6b79ca06304" />
-<img width="443" alt="Screen Shot 2025-02-26 at 11 44 02 AM" src="https://github.com/user-attachments/assets/ea2264d3-1289-4d7a-9076-4e68262fbbd8" />
+<img width="443" alt="Screen Shot 2025-02-26 at 11 43 21 AM" src="https://github.com/user-attachments/assets/9ea02d83-9572-452d-8345-f90e313e5587" /> <img width="443" alt="Screen Shot 2025-02-26 at 11 43 45 AM" src="https://github.com/user-attachments/assets/2c3027c9-76ee-49a5-8016-e6b79ca06304" /> <img width="443" alt="Screen Shot 2025-02-26 at 11 44 02 AM" src="https://github.com/user-attachments/assets/ea2264d3-1289-4d7a-9076-4e68262fbbd8" />
 
 **Home Page:**
 
