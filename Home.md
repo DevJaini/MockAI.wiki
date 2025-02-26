@@ -22,17 +22,13 @@ Goals:
 
 ---
 
-Here's a well-structured **Social Impact** section for your **MockAI GitHub Wiki**:  
-
----
-
 # **Social Impact**  
 
 - **Bridging Employment Gaps:** Helping job seekers—especially fresh graduates, career switchers, and individuals from underprivileged backgrounds—improve their confidence and performance. This leads to **better hiring outcomes** and reduces employment disparities.  
 
 - **Increasing Accessibility:** Users can practice **anytime, anywhere**, making it ideal for those in **rural areas** or with **limited mobility** who may not have access to career coaching services.  
 
-- **Reducing Job Search Stress:**Interviews can be stressful, leading to **anxiety and poor performance**. MockAI provides a **judgment-free, low-pressure** environment where users can practice as many times as needed, boosting confidence and mental well-being.  
+- **Reducing Job Search Stress:** Interviews can be stressful, leading to **anxiety and poor performance**. MockAI provides a **judgment-free, low-pressure** environment where users can practice as many times as needed, boosting confidence and mental well-being.  
 
 ---
 
@@ -49,32 +45,40 @@ Here's a well-structured **Social Impact** section for your **MockAI GitHub Wiki
 
 ## UI Snapshots
 
-Signup Page:
+**Signup Page:**
+
 <img width="1677" alt="Screen Shot 2025-02-26 at 11 42 15 AM" src="https://github.com/user-attachments/assets/79174269-35f9-4142-a375-9361bfff1b35" />
 
-Login Page: 
+**Login Page:**
+
 <img width="543" alt="Screen Shot 2025-02-26 at 11 42 45 AM" src="https://github.com/user-attachments/assets/5d2bfcd2-9596-415c-ac99-2065cf8595c8" />
 
-Forgot Password Pages:
+**Forgot Password Pages:**
+
 <img width="521" alt="Screen Shot 2025-02-26 at 11 43 21 AM" src="https://github.com/user-attachments/assets/9ea02d83-9572-452d-8345-f90e313e5587" />
 <img width="479" alt="Screen Shot 2025-02-26 at 11 43 45 AM" src="https://github.com/user-attachments/assets/2c3027c9-76ee-49a5-8016-e6b79ca06304" />
 <img width="473" alt="Screen Shot 2025-02-26 at 11 44 02 AM" src="https://github.com/user-attachments/assets/ea2264d3-1289-4d7a-9076-4e68262fbbd8" />
 
-Home Page:
+**Home Page:**
+
 <img width="1722" alt="Screen Shot 2025-02-26 at 11 44 33 AM" src="https://github.com/user-attachments/assets/20327988-5276-4a49-b698-cc547f27546b" />
 <img width="1712" alt="Screen Shot 2025-02-26 at 11 45 02 AM" src="https://github.com/user-attachments/assets/62ddfcdf-4129-48cd-8884-c445cf404e2c" />
 
-Profile Update Pages:
+**Profile Update Pages:**
+
 <img width="546" alt="Screen Shot 2025-02-26 at 11 45 45 AM" src="https://github.com/user-attachments/assets/9dbc943e-a2c7-4563-b53f-0b579eee2112" />
 <img width="682" alt="Screen Shot 2025-02-26 at 11 45 55 AM" src="https://github.com/user-attachments/assets/7b843b3d-420a-4a08-bca9-740d43ff89c2" />
 
-Resume Uploading Page:
+**Resume Uploading Page:**
+
 <img width="739" alt="Screen Shot 2025-02-26 at 11 46 16 AM" src="https://github.com/user-attachments/assets/fde6cd79-ba25-4bac-93d4-2babdcfb90d4" />
 
-Interview Session Page:
+**Interview Session Page:**
+
 <img width="1725" alt="Screen Shot 2025-02-26 at 11 47 30 AM" src="https://github.com/user-attachments/assets/dc01de9b-349a-476e-971a-0dce4169501b" />
 
-Performance Feedback Page:
+**Performance Feedback Page:**
+
 <img width="1714" alt="Screen Shot 2025-02-26 at 11 48 20 AM" src="https://github.com/user-attachments/assets/61f675e6-d701-4dfd-bc99-5163a016463b" />
 
 ---
@@ -91,28 +95,8 @@ Performance Feedback Page:
 
 ## User Manual
 
-1. **Homepage**:
-   - When users first visit the platform, they will land on the homepage. This page includes a brief introduction to the AI-Powered Job Interview Simulator and its features.
-   - **Start Interview Button**: A prominent "Start Interview" button on the homepage will guide users to the next steps in the interview process.
-
-2. **Upload Resume and Job Description**:
-   - The user can upload their resume and job description in PDF or DOCX format.
-   - The AI will parse these documents to generate relevant interview questions.
-
-3. **Start the Interview**:
-   - After uploading, users click the “Start Interview” button.
-   - The AI will initiate a video mock interview, displaying a question on the screen and prompting the user to respond.
-   - Users can answer by speaking or typing, and the system will recognize speech via speech-to-text and analyze body language using face detection.
-
-4. **Feedback and Review**:
-   - Once the mock interview ends, users will receive feedback on their answers, speech quality, and body language.
-   - The feedback will include suggestions for improvement, such as speaking more clearly or using more confident body language.
-
----
-
-
 **1. Homepage**  
-- When users first visit the platform, they land on the **homepage**, which provides an introduction to the **AI-Powered Job Interview Simulator** and its features.  
+- When users first visit the platform, they land on the **homepage**, which provides an introduction to the **MockAI** and its features.  
 - The homepage includes two buttons:  
   - **Login** – For returning users to access their accounts.  
   - **Sign Up** – For new users to create an account.  
@@ -122,10 +106,10 @@ Performance Feedback Page:
   - Users create an account by entering their **name, email, and password**.  
 - **Login Process**:  
   - Registered users can log in using their **email and password**.  
-- Once logged in, users are redirected to the **dashboard**, where they can begin the interview process.  
+- Once logged in, users are redirected to the **HomePage**, where they can begin the interview process.  
 
 **3. Start Interview**  
-- After logging in, users return to the homepage, where they can now access the **"Start Interview"** button.  
+- At homepage, where they can now access the **"Start Interview"** button.  
 - Clicking this button takes users to the resume and job description upload page.  
 
 **4. Upload Resume and Job Description**  
@@ -134,7 +118,7 @@ Performance Feedback Page:
 
 **5. Begin Mock Interview**  
 - Users click **“Start Interview”**, and the AI initiates a **video mock interview**.  
-- The system displays questions on the screen and prompts the user to respond.  
+- The system displays questions on the screen while an AI voice reads them aloud, prompting the user to respond.  
 - Users can answer then system will:  
   - Recognize speech using **speech-to-text technology**.  
   - Analyze **body language and facial expressions** using face detection.  
@@ -144,11 +128,8 @@ Performance Feedback Page:
   - **Answer Quality** – AI-generated insights on relevance and clarity.  
   - **Speech Analysis** – Evaluation of tone, clarity, and confidence.  
   - **Body Language Assessment** – Insights on posture, eye contact, and expressions.  
-- The system provides **personalized improvement suggestions** to help users enhance their interview skills.  
 
 ---
-
-This structure ensures the **correct flow**, where users land on the homepage, then **sign up/login** before starting the interview process. Let me know if you need any changes! 🚀😊
 
 ## About the Developers
 
