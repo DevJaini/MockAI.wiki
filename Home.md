@@ -47,7 +47,7 @@ Goals:
 
 **Signup Page:**
 
-<img width="1677" alt="Screen Shot 2025-02-26 at 11 42 15 AM" src="https://github.com/user-attachments/assets/79174269-35f9-4142-a375-9361bfff1b35" />
+<img width="543" alt="Screen Shot 2025-02-26 at 11 42 15 AM" src="https://github.com/user-attachments/assets/79174269-35f9-4142-a375-9361bfff1b35" />
 
 **Login Page:**
 
