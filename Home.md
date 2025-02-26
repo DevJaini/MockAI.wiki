@@ -149,25 +149,27 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 ## Developers' Notes
 
 Jaini Shah:
-- **Frontend Development**: Developing the website interface using React.js, working on building the core structure for the resume upload and interview simulation features.
+- **Frontend & Backend Development:** Developed the UI components, including the Home Page, Resume Uploader Page, Interview Page, and Analysis Page. Working on integrating AI-driven question generation to dynamically generate personalized interview questions.
 
 Krutik Doshi:
-- **UI/UX Design and Documentation**: Working on the user interface. Also working on the project documentation and planning. 
+- **UI/UX Design & Development:** Finalized the UI designs and developed essential user authentication components, such as the Signup, Login, Forgot Password, Profile Update, and Reset Password pages. Managed the project documentation, ensuring clear and structured records for the entire system, including detailed technical workflows and feature implementation.
 
 Kathan Pathak:
-- **Backend Setup and AI Integration**: Started setting up FastAPI for the backend and working on integrating the OpenAI API for generating interview questions based on resumes and job descriptions.
+- **Backend Development & AI Integration:** Focused on implementing the tone and speech analysis models for user response evaluation. Developed features for recording, uploading, and transcribing user responses using MediaRecorder APIs and a FastAPI audio upload endpoint.
 
 ---
 
 ## Upcoming Updates
 
-1. **UI Design Finalization**: We will continue developing and finalizing the user interface, focusing on the homepage, resume upload functionality, and the interview simulation page.
+1. **AI Question Generation Integration**: Continue integrating AI question generation with the frontend to dynamically generate personalized interview questions based on user resumes.
 
-2. **Frontend Development**: Implement the frontend functionality for the "Start Interview" process, resume upload interface, and integration with the backend to pass the uploaded resume for question generation.
+2. **User Video Recording**: Implement a feature for users to record videos during the interview process, with the video data being sent to the backend for analysis.
 
-3. **Backend Development**: The FastAPI backend will be further developed to handle data flow between the frontend and AI systems. This includes refining the OpenAI API integration for question generation based on user resumes.
+3. **Audio and Video Analysis**: Develop backend functionality to analyze both audio (tone, speech patterns) and video (body language) from user recordings to provide comprehensive feedback.
 
-4. **Documentation and Planning**: Continue to refine project documentation, including detailed user manuals, developer notes, and defining the next steps for the following sprints.
+4. **UI and Backend Sync**: Work on synchronizing the frontend video recording feature with the backend analysis, ensuring smooth data flow and accurate processing.
+
+5. **Documentation Update**: Update the documentation to reflect the new features, including the integration of video/audio analysis and AI question generation.
 
 ---
 
