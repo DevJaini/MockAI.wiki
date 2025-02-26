@@ -47,7 +47,7 @@ Goals:
 
 **Signup Page:**
 
-<img width="543" alt="Screen Shot 2025-02-26 at 11 42 15 AM" src="https://github.com/user-attachments/assets/79174269-35f9-4142-a375-9361bfff1b35" />
+<img width="643" alt="Screen Shot 2025-02-26 at 11 42 15 AM" src="https://github.com/user-attachments/assets/79174269-35f9-4142-a375-9361bfff1b35" />
 
 **Login Page:**
 
@@ -55,14 +55,13 @@ Goals:
 
 **Forgot Password Pages:**
 
-<img width="543" alt="Screen Shot 2025-02-26 at 11 43 21 AM" src="https://github.com/user-attachments/assets/9ea02d83-9572-452d-8345-f90e313e5587" />
-<img width="543" alt="Screen Shot 2025-02-26 at 11 43 45 AM" src="https://github.com/user-attachments/assets/2c3027c9-76ee-49a5-8016-e6b79ca06304" />
-<img width="543" alt="Screen Shot 2025-02-26 at 11 44 02 AM" src="https://github.com/user-attachments/assets/ea2264d3-1289-4d7a-9076-4e68262fbbd8" />
+<img width="443" alt="Screen Shot 2025-02-26 at 11 43 21 AM" src="https://github.com/user-attachments/assets/9ea02d83-9572-452d-8345-f90e313e5587" /><img width="443" alt="Screen Shot 2025-02-26 at 11 43 45 AM" src="https://github.com/user-attachments/assets/2c3027c9-76ee-49a5-8016-e6b79ca06304" />
+<img width="443" alt="Screen Shot 2025-02-26 at 11 44 02 AM" src="https://github.com/user-attachments/assets/ea2264d3-1289-4d7a-9076-4e68262fbbd8" />
 
 **Home Page:**
 
-<img width="543" alt="Screen Shot 2025-02-26 at 11 44 33 AM" src="https://github.com/user-attachments/assets/20327988-5276-4a49-b698-cc547f27546b" />
-<img width="543" alt="Screen Shot 2025-02-26 at 11 45 02 AM" src="https://github.com/user-attachments/assets/62ddfcdf-4129-48cd-8884-c445cf404e2c" />
+<img width="643" alt="Screen Shot 2025-02-26 at 11 44 33 AM" src="https://github.com/user-attachments/assets/20327988-5276-4a49-b698-cc547f27546b" />
+<img width="643" alt="Screen Shot 2025-02-26 at 11 45 02 AM" src="https://github.com/user-attachments/assets/62ddfcdf-4129-48cd-8884-c445cf404e2c" />
 
 **Profile Update Pages:**
 
@@ -71,15 +70,15 @@ Goals:
 
 **Resume Uploading Page:**
 
-<img width="543" alt="Screen Shot 2025-02-26 at 11 46 16 AM" src="https://github.com/user-attachments/assets/fde6cd79-ba25-4bac-93d4-2babdcfb90d4" />
+<img width="443" alt="Screen Shot 2025-02-26 at 11 46 16 AM" src="https://github.com/user-attachments/assets/fde6cd79-ba25-4bac-93d4-2babdcfb90d4" />
 
 **Interview Session Page:**
 
-<img width="543" alt="Screen Shot 2025-02-26 at 11 47 30 AM" src="https://github.com/user-attachments/assets/dc01de9b-349a-476e-971a-0dce4169501b" />
+<img width="643" alt="Screen Shot 2025-02-26 at 11 47 30 AM" src="https://github.com/user-attachments/assets/dc01de9b-349a-476e-971a-0dce4169501b" />
 
 **Performance Feedback Page:**
 
-<img width="543" alt="Screen Shot 2025-02-26 at 11 48 20 AM" src="https://github.com/user-attachments/assets/61f675e6-d701-4dfd-bc99-5163a016463b" />
+<img width="643" alt="Screen Shot 2025-02-26 at 11 48 20 AM" src="https://github.com/user-attachments/assets/61f675e6-d701-4dfd-bc99-5163a016463b" />
 
 ---
 
