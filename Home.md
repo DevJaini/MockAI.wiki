@@ -40,6 +40,7 @@ Goals:
 - **Performance Feedback:** Detailed insights on performance, highlighting strengths and areas for improvement.
 - **Speech Analysis:** Analyzes speech clarity, tone, and confidence levels using AI models.
 - **Interview Simulation with Timed Sessions:** Practice under real interview conditions to build confidence.
+- **Pronunciation Improvement Model:** Analyzes pronunciation patterns, identifies mispronunciations, and provides targeted feedback to help users improve their spoken responses.
 
 ---
 
@@ -128,14 +129,14 @@ Goals:
 **6. Feedback and Review**  
 - After the interview, users receive **detailed feedback**, including:  
   - **Answer Quality** – AI-generated insights on relevance and clarity.  
-  - **Speech Analysis** – Evaluation of tone, clarity, and confidence.  
+  - **Speech Analysis** – Evaluation of tone, clarity, confidence, and pronunciations.  
   - **Body Language Assessment** – Insights on posture, eye contact, and expressions.  
 
 ---
 
 ## About the Developers
 
-- **Jaini Shah** : Frontend Developer  
+- **Jaini Shah** : Full Stack Developer  
   Jaini is an master's student with a strong background in web development, focusing on React.js and JavaScript technologies. She is responsible for building the frontend of the platform, and integrates the frontend with the backend API.
 
 - **Krutik Doshi** : UI/UX Designer and Documentation Specialist  
@@ -151,27 +152,23 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 ## Developers' Notes
 
 Jaini Shah:
-- **Frontend & Backend Development:** Developed the UI components, including the Home Page, Resume Uploader Page, Interview Page, and Analysis Page. Working on integrating AI-driven question generation to dynamically generate personalized interview questions.
+- **Frontend & Backend Development:** Integrating the backend APIs into frontend and resolving errors, and helping team with documentation.
 
 Krutik Doshi:
-- **UI/UX Design & Development:** Finalized the UI designs and developed essential user authentication components, such as the Signup, Login, Forgot Password, Profile Update, and Reset Password pages. Managed the project documentation, ensuring clear and structured records for the entire system, including detailed technical workflows and feature implementation.
+- **UI/UX Design & Development:** Updating the UI designs and minor issue on frontend, including detailed technical workflows and feature implementation.
 
 Kathan Pathak:
-- **Backend Development & AI Integration:** Focused on implementing the tone and speech analysis models for user response evaluation. Developed features for recording, uploading, and transcribing user responses using MediaRecorder APIs and a FastAPI audio upload endpoint.
+- **Backend Development & AI Integration:** Focused on implementing the speech and pronunciation analysis models for evaluation report. 
 
 ---
 
 ## Upcoming Updates
 
-1. **AI Question Generation Integration**: Continue integrating AI question generation with the frontend to dynamically generate personalized interview questions based on user resumes.
+1. **AI Question Generation Integration**: Continue integrating AI question generation with the frontend.
 
-2. **User Video Recording**: Implement a feature for users to record videos during the interview process, with the video data being sent to the backend for analysis.
+2. **Audio Analysis**: Developing model for to analyze pronunciation with dataset.
 
-3. **Audio and Video Analysis**: Develop backend functionality to analyze both audio (tone, speech patterns) and video (body language) from user recordings to provide comprehensive feedback.
-
-4. **UI and Backend Sync**: Work on synchronizing the frontend video recording feature with the backend analysis, ensuring smooth data flow and accurate processing.
-
-5. **Documentation Update**: Update the documentation to reflect the new features, including the integration of video/audio analysis and AI question generation.
+3. **Documentation Update**: Updating the documentation to reflect the in progress and new tasks.
 
 ---
 
@@ -182,9 +179,6 @@ Kathan Pathak:
 
 2. **User Interface Enhancements**:  
    As we progress, we will continue refining the user interface, adding more interactive elements to improve the overall user experience. This includes better feedback visualizations and dynamic suggestions during the interview.
-
-3. **Expanded Resume Input Options**:  
-   We plan to add more flexibility to the resume input, allowing users to directly copy and paste their resume text or link their LinkedIn profiles for a smoother experience.
 
 ---
 
