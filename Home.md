@@ -93,6 +93,7 @@ Goals:
 - **AI/ML Models:** OpenAI GPT-4 for resume-based question generation.
 - **Body Language Analysis:** MediaPipe for gesture and facial expression analysis.
 - **Speech Processing:** OpenAI Whisper API (speech-to-text transcription) and pyttsx3 (text-to-speech synthesis).
+- **Version Control & Project Management:** GitHub for version control, GitHub Wiki for project documentation, and Jira for task management and project tracking.
 
 ---
 
