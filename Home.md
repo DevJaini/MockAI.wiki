@@ -90,6 +90,7 @@ Goals:
 
 - **Frontend:** React.js for the web interface and MediaRecorder API for in-browser audio recording.
 - **Backend:** Python with FastAPI for efficient API handling.
+- **NLP:** spaCy for resume/job description parsing and keyword extraction.
 - **AI/ML Models:** OpenAI GPT-4 for resume-based question generation.
 - **Body Language Analysis:** MediaPipe for gesture and facial expression analysis.
 - **Speech Processing:** OpenAI Whisper API (speech-to-text transcription) and Google Cloud API (text-to-speech synthesis).
@@ -153,21 +154,21 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 ## Developers' Notes
 
 Jaini Shah:
-- **Frontend & Backend Development:** Integrating the backend APIs into frontend and resolving errors, and helping team with documentation.
+- **Frontend & Backend Development:** Integrating the backend APIs into frontend and resolving errors, reconstructing backend code and helping team with documentation.
 
 Krutik Doshi:
-- **UI/UX Design & Development:** Updating the UI designs and minor issue on frontend, including detailed technical workflows and feature implementation.
+- **UI/UX Design & Development:** Helping with APIs integration in the frontend and setting backend responses in the UI, including detailed technical workflows and feature implementation.
 
 Kathan Pathak:
-- **Backend Development & AI Integration:** Focused on implementing the speech and pronunciation analysis models for evaluation report. 
+- **Backend Development & AI Integration:** Focused on improving the analysis models for evaluation report, and improving the logic for final performance reports.
 
 ---
 
 ## Upcoming Updates
 
-1. **AI Question Generation Integration**: Continue integrating AI question generation with the frontend.
+1. **AI Question Generation Integration**: AI interview question text-to-speech and speech-to-text integration with the frontend.
 
-2. **Audio Analysis**: Developing model for to analyze pronunciation with dataset.
+2. **Pronunciation Analysis**: Improving model for to analyze pronunciation with dataset.
 
 3. **Documentation Update**: Updating the documentation to reflect the in progress and new tasks.
 
