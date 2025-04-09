@@ -179,6 +179,8 @@ Kathan Pathak:
    As we progress, we will continue refining the user interface, adding more interactive elements to improve the overall user experience. This includes better feedback visualizations and dynamic suggestions during the interview.
 
 ## Project Burndown Chart
+![image](https://github.com/user-attachments/assets/f76b5ea7-a8b1-455b-8c40-ce0a7465ba23)
+
 ---
 
 Professor _**Emi Harry**_ is guiding the development of "MockAI," providing expertise and support to ensure the project’s success and alignment with academic goals.
