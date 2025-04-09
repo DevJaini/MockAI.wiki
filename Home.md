@@ -25,9 +25,7 @@ Goals:
 ## **Social Impact**  
 
 - **Bridging Employment Gaps:** Helping job seekers—especially fresh graduates, career switchers, and individuals from underprivileged backgrounds—improve their confidence and performance. This leads to **better hiring outcomes** and reduces employment disparities.  
-
 - **Increasing Accessibility:** Users can practice **anytime, anywhere**, making it ideal for those in **rural areas** or with **limited mobility** who may not have access to career coaching services.  
-
 - **Reducing Job Search Stress:** Interviews can be stressful, leading to **anxiety and poor performance**. MockAI provides a **judgment-free, low-pressure** environment where users can practice as many times as needed, boosting confidence and mental well-being.  
 
 ---
@@ -157,19 +155,17 @@ Jaini Shah:
 - **Frontend & Backend Development:** Integrating the backend APIs into frontend and resolving errors, reconstructing backend code and helping team with documentation.
 
 Krutik Doshi:
-- **UI/UX Design & Development:** Helping with APIs integration in the frontend and setting backend responses in the UI, including detailed technical workflows and feature implementation.
+- **Frontend & Backend Development:** Helping with APIs integration in the frontend and setting backend responses in the UI, including detailed technical workflows and feature implementation.
 
 Kathan Pathak:
-- **Backend Development & AI Integration:** Focused on improving the analysis models for evaluation report, and improving the logic for final performance reports.
+- **Backend Development & AI Integration:** Working on implementing Claude model and parameters for interview results.
 
 ---
 
 ## Upcoming Updates
 
-1. **AI Question Generation Integration**: AI interview question text-to-speech and speech-to-text integration with the frontend.
-
-2. **Pronunciation Analysis**: Improving model for to analyze pronunciation with dataset.
-
+1. **Claude model Integration**: Integration of Claude model to get more accurate results.
+2. **Interview Results**: Clarity and analyzed parameters on results page.
 3. **Documentation Update**: Updating the documentation to reflect the in progress and new tasks.
 
 ---
@@ -182,6 +178,7 @@ Kathan Pathak:
 2. **User Interface Enhancements**:  
    As we progress, we will continue refining the user interface, adding more interactive elements to improve the overall user experience. This includes better feedback visualizations and dynamic suggestions during the interview.
 
+## Project Burndown Chart
 ---
 
 Professor _**Emi Harry**_ is guiding the development of "MockAI," providing expertise and support to ensure the project’s success and alignment with academic goals.
