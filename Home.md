@@ -5,7 +5,6 @@
 MockAI is a web-based platform designed to help job seekers prepare for interviews through an AI-driven mock interview system. The platform customizes interview questions based on the user’s resume and the specific job description, provides real-time feedback on speech and body language, and offers valuable insights to improve performance.
 
 ---
-
 ## Project Relevance
 
 In today’s competitive job market, performing well in interviews is crucial. This project aims to bridge the gap by providing job seekers with an interactive and personalized interview preparation tool. By simulating realistic interviews with intelligent feedback, users can better understand their strengths and weaknesses before facing real-world interviews.
@@ -21,7 +20,6 @@ Goals:
 - **Prepare Users for Real-World Interviews**: To increase the chances of job seekers excelling in their interviews with real-time analysis and post-interview feedback.
 
 ---
-
 ## **Social Impact**  
 
 - **Bridging Employment Gaps:** Helping job seekers—especially fresh graduates, career switchers, and individuals from underprivileged backgrounds—improve their confidence and performance. This leads to **better hiring outcomes** and reduces employment disparities.  
@@ -29,7 +27,6 @@ Goals:
 - **Reducing Job Search Stress:** Interviews can be stressful, leading to **anxiety and poor performance**. MockAI provides a **judgment-free, low-pressure** environment where users can practice as many times as needed, boosting confidence and mental well-being.  
 
 ---
-
 ## Unique Features
 
 - **Resume-Based Question Generation:** Custom interview questions based on the user’s resume and job description.
@@ -41,7 +38,6 @@ Goals:
 - **Pronunciation Improvement Model:** Analyzes pronunciation patterns, identifies mispronunciations, and provides targeted feedback to help users improve their spoken responses.
 
 ---
-
 ## UI Snapshots
 
 **Signup Page:**
@@ -83,7 +79,6 @@ Goals:
 <img width="743" alt="Screen Shot 2025-02-26 at 11 48 20 AM" src="https://github.com/user-attachments/assets/61f675e6-d701-4dfd-bc99-5163a016463b" />
 
 ---
-
 ## Technology Stack
 
 - **Frontend:** React.js for the web interface and MediaRecorder API for in-browser audio recording.
@@ -95,7 +90,6 @@ Goals:
 - **Version Control & Project Management:** GitHub for version control, GitHub Wiki for project documentation, and Jira for task management and project tracking.
 
 ---
-
 ## User Manual
 
 **1. Homepage**  
@@ -133,7 +127,6 @@ Goals:
   - **Body Language Assessment** – Insights on posture, eye contact, and expressions.  
 
 ---
-
 ## About the Developers
 
 - **Jaini Shah** : Full Stack Developer  
@@ -146,7 +139,6 @@ Goals:
 We are graduate students pursuing computer science at Loyola Marymount University
 
 ---
-
 ## Developers' Notes
 
 - Jaini Shah: **Frontend & Backend Development:** Reconstructing backend and frontend code and helping team with documentation and testing.
@@ -154,7 +146,6 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 - Kathan Pathak: **Backend Development:** Improving backend code and helping team with testing.
 
 ---
-
 ## Upcoming Updates
 
 1. **Interview Question Generation**: The number of interview questions will now be personalized based on user preferences.
@@ -169,5 +160,6 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 
 2. **User Interface Enhancements**:  
    As we progress, we will continue refining the user interface, adding more interactive elements to improve the overall user experience. This includes better feedback visualizations and dynamic suggestions during the interview.
+
 ---
 Professor _**Emi Harry**_ is guiding the development of "MockAI," providing expertise and support to ensure the project’s success and alignment with academic goals.
