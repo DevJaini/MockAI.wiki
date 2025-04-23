@@ -162,7 +162,6 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 3. **Documentation Update**: Updating the documentation to reflect the in progress and new tasks.
 
 ---
-
 ## Future Development
 
 1. **Improved Speech and Body Language Feedback**:  
@@ -170,7 +169,5 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 
 2. **User Interface Enhancements**:  
    As we progress, we will continue refining the user interface, adding more interactive elements to improve the overall user experience. This includes better feedback visualizations and dynamic suggestions during the interview.
-
 ---
-
 Professor _**Emi Harry**_ is guiding the development of "MockAI," providing expertise and support to ensure the project’s success and alignment with academic goals.
