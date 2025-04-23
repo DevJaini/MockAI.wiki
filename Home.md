@@ -138,10 +138,8 @@ Goals:
 
 - **Jaini Shah** : Full Stack Developer  
   Jaini is an master's student with a strong background in web development, focusing on React.js and JavaScript technologies. She is responsible for building the frontend of the platform, and integrates the frontend with the backend API.
-
 - **Krutik Doshi** : UI/UX Designer, Frontend Developer and Documentation Specialist  
   Krutik is skilled in UI/UX design and is responsible for creating a user-friendly and visually appealing interface. Krutik handles project planning and documentation, also helping developers on frontend and ensuring that the project stays organized and all team members are aligned.
-
 - **Kathan Pathak** : AI/ML Specialist and Backend Developer  
   Kathan is the team’s AI/ML expert, responsible for setting up the backend architecture and integrating AI models.
 
@@ -153,10 +151,8 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 
 Jaini Shah:
 - **Frontend & Backend Development:** Reconstructing backend and frontend code and helping team with documentation and testing.
-
 Krutik Doshi:
 - **Frontend Development:** Changes on frontend code and helping team with testing, BMC and documentation.
-
 Kathan Pathak:
 - **Backend Development:** Improving backend code and helping team with testing.
 
@@ -177,7 +173,6 @@ Kathan Pathak:
 
 2. **User Interface Enhancements**:  
    As we progress, we will continue refining the user interface, adding more interactive elements to improve the overall user experience. This includes better feedback visualizations and dynamic suggestions during the interview.
-
 
 ---
 
