@@ -151,8 +151,7 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 
 ## Developers' Notes
 
-Jaini Shah: **Frontend & Backend Development:** 
-Reconstructing backend and frontend code and helping team with documentation and testing.
+Jaini Shah: **Frontend & Backend Development:** Reconstructing backend and frontend code and helping team with documentation and testing.
 
 Krutik Doshi: **Frontend Development:** Changes on frontend code and helping team with testing, BMC and documentation.
 
