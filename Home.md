@@ -1,4 +1,4 @@
-# MockAI: AI-Powered Job Interview Simulator
+## MockAI: AI-Powered Job Interview Simulator
 
 ### Introduction
 
@@ -20,14 +20,14 @@ Goals:
 - **Prepare Users for Real-World Interviews**: To increase the chances of job seekers excelling in their interviews with real-time analysis and post-interview feedback.
 
 ---
-## **Social Impact**  
+### **Social Impact**  
 
 - **Bridging Employment Gaps:** Helping job seekers—especially fresh graduates, career switchers, and individuals from underprivileged backgrounds—improve their confidence and performance. This leads to **better hiring outcomes** and reduces employment disparities.  
 - **Increasing Accessibility:** Users can practice **anytime, anywhere**, making it ideal for those in **rural areas** or with **limited mobility** who may not have access to career coaching services.  
 - **Reducing Job Search Stress:** Interviews can be stressful, leading to **anxiety and poor performance**. MockAI provides a **judgment-free, low-pressure** environment where users can practice as many times as needed, boosting confidence and mental well-being.  
 
 ---
-## Unique Features
+### Unique Features
 
 - **Resume-Based Question Generation:** Custom interview questions based on the user’s resume and job description.
 - **Live AI Video Interview:** AI conducts real-time video mock interviews, using speech recognition to assess responses.
@@ -38,7 +38,7 @@ Goals:
 - **Pronunciation Improvement Model:** Analyzes pronunciation patterns, identifies mispronunciations, and provides targeted feedback to help users improve their spoken responses.
 
 ---
-## UI Snapshots
+### UI Snapshots
 
 **Signup Page:**
 
@@ -79,7 +79,7 @@ Goals:
 <img width="743" alt="Screen Shot 2025-02-26 at 11 48 20 AM" src="https://github.com/user-attachments/assets/61f675e6-d701-4dfd-bc99-5163a016463b" />
 
 ---
-## Technology Stack
+### Technology Stack
 
 - **Frontend:** React.js for the web interface and MediaRecorder API for in-browser audio recording.
 - **Backend:** Python with FastAPI for efficient API handling.
@@ -90,7 +90,7 @@ Goals:
 - **Version Control & Project Management:** GitHub for version control, GitHub Wiki for project documentation, and Jira for task management and project tracking.
 
 ---
-## User Manual
+### User Manual
 
 **1. Homepage**  
 - When users first visit the platform, they land on the **homepage**, which provides an introduction to the **MockAI** and its features.  
@@ -127,7 +127,7 @@ Goals:
   - **Body Language Assessment** – Insights on posture, eye contact, and expressions.  
 
 ---
-## About the Developers
+### About the Developers
 
 - **Jaini Shah** : Full Stack Developer  
   Jaini is an master's student with a strong background in web development, focusing on React.js and JavaScript technologies. She is responsible for building the frontend of the platform, and integrates the frontend with the backend API.
@@ -139,21 +139,21 @@ Goals:
 We are graduate students pursuing computer science at Loyola Marymount University
 
 ---
-## Developers' Notes
+### Developers' Notes
 
 - Jaini Shah: **Frontend & Backend Development:** Reconstructing backend and frontend code and helping team with documentation and testing.
 - Krutik Doshi: **Frontend Development:** Changes on frontend code and helping team with testing, BMC and documentation.
 - Kathan Pathak: **Backend Development:** Improving backend code and helping team with testing.
 
 ---
-## Upcoming Updates
+### Upcoming Updates
 
 1. **Interview Question Generation**: The number of interview questions will now be personalized based on user preferences.
 2. **Interview Results**: Clarity and analyzed parameters on results page.
 3. **Documentation Update**: Updating the documentation to reflect the in progress and new tasks.
 
 ---
-## Future Development
+### Future Development
 
 1. **Improved Speech and Body Language Feedback**:  
    Once the initial body language and speech analysis features are integrated, we will work on refining them for more accurate and detailed feedback on users’ tone, pace, posture, and facial expressions.
