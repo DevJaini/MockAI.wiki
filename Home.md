@@ -3,6 +3,7 @@
 ## Introduction
 
 MockAI is a web-based platform designed to help job seekers prepare for interviews through an AI-driven mock interview system. The platform customizes interview questions based on the user’s resume and the specific job description, provides real-time feedback on speech and body language, and offers valuable insights to improve performance.
+
 ---
 ## Project Relevance
 
