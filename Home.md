@@ -1,11 +1,11 @@
 # MockAI: AI-Powered Job Interview Simulator
 
-## Introduction
+### Introduction
 
 MockAI is a web-based platform designed to help job seekers prepare for interviews through an AI-driven mock interview system. The platform customizes interview questions based on the user’s resume and the specific job description, provides real-time feedback on speech and body language, and offers valuable insights to improve performance.
 
 ---
-## Project Relevance
+### Project Relevance
 
 In today’s competitive job market, performing well in interviews is crucial. This project aims to bridge the gap by providing job seekers with an interactive and personalized interview preparation tool. By simulating realistic interviews with intelligent feedback, users can better understand their strengths and weaknesses before facing real-world interviews.
 
