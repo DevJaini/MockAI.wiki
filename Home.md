@@ -86,12 +86,14 @@ Goals:
 
 ## Technology Stack
 
-- **Frontend:** React.js for the web interface and MediaRecorder API for in-browser audio recording.
+- **Frontend:** React.js with Tailwind CSS (styling) and MediaRecorder API for in-browser audio recording.
 - **Backend:** Python with FastAPI for efficient API handling.
-- **NLP:** spaCy for resume/job description parsing and keyword extraction.
-- **AI/ML Models:** OpenAI GPT-4 for resume-based question generation.
-- **Body Language Analysis:** MediaPipe for gesture and facial expression analysis.
-- **Speech Processing:** OpenAI Whisper API (speech-to-text transcription) and Google Cloud API (text-to-speech synthesis).
+- **NLP:** spaCy for resume/job description keyword extraction.
+- **Document Parsing:** pdfplumber (PDFs), python-docx (DOCX files).
+- **AI/ML Models:** ChatGPT-4o and Claude 3 for resume-based question generation and evaluation.
+- **Body Language Analysis:** MediaPipe for facial analysis.
+- **Speech Processing:** Whisper (speech-to-text) and Google gTTS (Google text-to-speech).
+- **Deployment:** Vercel (Frontend), Render (Backend).
 - **Version Control & Project Management:** GitHub for version control, GitHub Wiki for project documentation, and Jira for task management and project tracking.
 
 ---
@@ -112,7 +114,7 @@ Goals:
 - Once logged in, users are redirected to the **HomePage**, where they can begin the interview process.  
 
 **3. Start Interview**  
-- At homepage, where they can now access the **"Start Interview"** button.  
+- At the homepage, where they can now access the **"Start Interview"** button.  
 - Clicking this button takes users to the resume and job description upload page.  
 
 **4. Upload Resume and Job Description**  
@@ -122,27 +124,33 @@ Goals:
 **5. Begin Mock Interview**  
 - Users click **“Start Interview”**, and the AI initiates a **video mock interview**.  
 - The system displays questions on the screen while an AI voice reads them aloud, prompting the user to respond.  
-- Users can answer then system will:  
+- Users can answer, then the system will:  
   - Recognize speech using **speech-to-text technology**.  
   - Analyze **body language and facial expressions** using face detection.  
 
 **6. Feedback and Review**  
 - After the interview, users receive **detailed feedback**, including:  
   - **Answer Quality** – AI-generated insights on relevance and clarity.  
-  - **Speech Analysis** – Evaluation of tone, clarity, confidence, and pronunciations.  
+  - **Speech Analysis** – Evaluation of tone, clarity, confidence, and pronunciation.  
   - **Body Language Assessment** – Insights on posture, eye contact, and expressions.  
+
+---
+
+##Project Burndown Chart
+<img width="1635" alt="Screen Shot 2025-05-06 at 12 27 52 AM" src="https://github.com/user-attachments/assets/63320aa1-ff3b-4c6a-a6da-34f1a7cb1b8b" />
+
 
 ---
 
 ## About the Developers
 
 - **Jaini Shah** : Full Stack Developer  
-  Jaini is an master's student with a strong background in web development, focusing on React.js and JavaScript technologies. She is responsible for building the frontend of the platform, and integrates the frontend with the backend API.
+  Jaini is a master's student with a strong background in web development, focusing on React.js and JavaScript technologies. She is responsible for building the frontend of the platform and integrating the frontend with the backend API. Also, working on the backend code and deployment.
 
-- **Krutik Doshi** : UI/UX Designer, Frontend Developer and Documentation Specialist  
-  Krutik is skilled in UI/UX design and is responsible for creating a user-friendly and visually appealing interface. Krutik handles project planning and documentation, also helping developers on frontend and ensuring that the project stays organized and all team members are aligned.
+- **Krutik Doshi**: UI/UX Designer, Frontend Developer, and Documentation Specialist  
+  Krutik is skilled in UI/UX design and is responsible for creating a user-friendly and visually appealing interface. Krutik handles project planning and documentation, also helping developers on the frontend and ensuring that the project stays organized and all team members are aligned.
 
-- **Kathan Pathak** : AI/ML Specialist and Backend Developer  
+- **Kathan Pathak**: AI/ML Specialist and Backend Developer  
   Kathan is the team’s AI/ML expert, responsible for setting up the backend architecture and integrating AI models.
 
 We are graduate students pursuing computer science at Loyola Marymount University
@@ -151,29 +159,18 @@ We are graduate students pursuing computer science at Loyola Marymount Universit
 
 ## Developers' Notes
 
-Jaini Shah: **Frontend & Backend Development:** Reconstructing backend and frontend code and helping team with documentation and testing.
+Jaini Shah: **Frontend & Backend Development:** Testing and deployment of both backend and frontend.
 
-Krutik Doshi: **Frontend Development:** Changes on frontend code and helping team with testing, BMC and documentation.
+Krutik Doshi: **Frontend Development:** Testing on frontend and worked on LMC, and user manual documentation.
 
-Kathan Pathak: **Backend Development:** Improving backend code and helping team with testing.
-
----
-
-## Upcoming Updates
-
-1. **Interview Question Generation**: The number of interview questions will now be personalized based on user preferences.
-2. **Interview Results**: Clarity and analyzed parameters on results page.
-3. **Documentation Update**: Updating the documentation to reflect the in progress and new tasks.
+Kathan Pathak: **Backend Development:** Testing backend code.
 
 ---
 
 ## Future Development
 
-1. **Improved Speech and Body Language Feedback**:  
-   Once the initial body language and speech analysis features are integrated, we will work on refining them for more accurate and detailed feedback on users’ tone, pace, posture, and facial expressions.
-
-2. **User Interface Enhancements**:  
-   As we progress, we will continue refining the user interface, adding more interactive elements to improve the overall user experience. This includes better feedback visualizations and dynamic suggestions during the interview.
+1. Adding Admin Dashboard to track user progress and feedback.  
+2. Build a cross-platform mobile version (React Native or Flutter) for on-the-go mock interviews.
 
 ---
 
