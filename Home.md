@@ -136,7 +136,7 @@ Goals:
 
 ---
 
-##Project Burndown Chart
+## Project Burndown Chart
 <img width="1635" alt="Screen Shot 2025-05-06 at 12 27 52 AM" src="https://github.com/user-attachments/assets/63320aa1-ff3b-4c6a-a6da-34f1a7cb1b8b" />
 
 
